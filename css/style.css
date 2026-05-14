@@ -1,0 +1,255 @@
+:root {
+  --main-color: #ff5b00;
+}
+img {
+  max-width: 100%;
+}
+
+body {
+  font-family: "Stack Sans Text", sans-serif;
+  background: #f5efe6;
+}
+.main-color {
+  color: var(--main-color);
+}
+
+.bg-main {
+  background-color: var(--main-color);
+}
+.navbar img {
+  width: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--main-color);
+}
+.navbar .nav-link:hover {
+  color: var(--main-color);
+}
+.logo span {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  padding: 15px;
+}
+
+.recipe-card {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.left-img {
+  position: relative;
+}
+
+.left-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rating-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  i {
+    color: gold;
+  }
+  span {
+    font-weight: 900;
+  }
+}
+
+.info-box {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background: white;
+  border-radius: 15px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+}
+.info-box div span {
+  font-size: small;
+}
+.tag {
+  background: #e6f4ea;
+  color: green;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.tag.blue {
+  background: #e3edff;
+  color: blue;
+}
+.icon {
+  background: #e6f4ea;
+  color: green;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  transition: 0.6s;
+}
+.icon:hover,
+.icon.orange:hover,
+.icon.orang1:hover {
+  background: #f0963d6c;
+}
+.icon.orange {
+  background: #ffefe3;
+  color: rgba(255, 115, 0, 0.577);
+  position: absolute;
+  right: 45px;
+}
+.icon.orang1 {
+  background: #ffefe3;
+  color: rgb(255, 115, 0);
+  position: absolute;
+  right: 0px;
+}
+
+.alert-box {
+  background: #ffe6e6;
+  border-left: 4px solid red;
+  padding: 10px;
+  border-radius: 10px;
+}
+.alert-box > .alert-text {
+  font-size: 8px;
+  font-weight: bold;
+  margin-top: 5px;
+  color: red;
+}
+.nav-tabs .nav-link {
+  color: black;
+}
+.nav-tabs .nav-link.active {
+  border-bottom: 3px solid orange;
+  color: orange;
+  font-weight: bold;
+}
+
+.ingredient-item {
+  margin-block: 10px;
+  background: #f2e6d9;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.circle-num {
+  width: 30px;
+  height: 30px;
+  background: orange;
+  color: white;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+.instructions-item {
+  color: rgb(110, 109, 109);
+  display: flex;
+  margin-block: 15px;
+}
+.instructions-item .circle-num {
+  width: 50px;
+  height: 50px;
+  background: orange;
+  color: white;
+  border-radius: 30%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+  font-weight: bold;
+}
+/* **** */
+.nutrition-item {
+  margin-block: 10px;
+  background-color: rgba(128, 128, 128, 0.185);
+}
+.nutrition-item span {
+  width: 50px;
+  height: 50px;
+  color: white;
+  border-radius: 30%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+  font-weight: bold;
+}
+.nutrition-item .calories {
+  background: rgba(255, 166, 0, 0.249);
+}
+.nutrition-item .calories i {
+  color: red;
+}
+.nutrition-item .Protein {
+  background: rgba(76, 0, 255, 0.249);
+}
+.nutrition-item .Protein i {
+  color: rgb(8, 0, 255);
+}
+.nutrition-item .Carbohydrates {
+  background: rgba(246, 255, 0, 0.249);
+}
+.nutrition-item .Carbohydrates i {
+  color: rgb(159, 59, 2);
+}
+.nutrition-item .Fat {
+  background: rgba(255, 0, 162, 0.192);
+}
+.nutrition-item .Fat i {
+  color: rgb(194, 6, 6);
+}
+.nutrition-item .Fiber {
+  background: rgba(74, 220, 164, 0.192);
+}
+.nutrition-item .Fiber i {
+  color: rgb(8, 105, 29);
+}
+.nutrition-item .Sodium {
+  background: rgba(203, 100, 189, 0.104);
+}
+.nutrition-item .Sodium i {
+  color: rgb(170, 4, 57);
+}
+
+.tips-box {
+  margin-block: 10px;
+  background: #fff6e6;
+  border-left: 4px solid orange;
+  padding: 10px;
+  border-radius: 10px;
+}
+.tips-box i {
+  color: var(--main-color);
+}
+.tips-box > .tips-text {
+  font-size: 11px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.try {
+  color: #e3edff;
+  background-image: linear-gradient(
+    to right,
+    rgb(255, 128, 0),
+    rgb(255, 25, 0)
+  );
+  transition: 0.6s;
+}
+
+.try:hover {
+  transform: scale(1.1);
+}
